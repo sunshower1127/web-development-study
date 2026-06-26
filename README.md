@@ -51,3 +51,4 @@ Next.js는 최종 목적지일 가능성이 높지만, 처음부터 Next.js로 �
 
 - [기술 선택 결정](/Users/sunwookim/Projects/web-development-study/docs/decisions/001-stack-and-framework.md)
 - [학습 로드맵](/Users/sunwookim/Projects/web-development-study/docs/chapters/00-roadmap.md)
+- [마일스톤](/Users/sunwookim/Projects/web-development-study/docs/milestones.md)
